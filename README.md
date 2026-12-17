@@ -80,10 +80,7 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://linkedin.com/in/malek-aljuhani) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malekaljuhani3@gmail.com)
-
-<!-- Add the Portfolio badge after the website is published and verified. -->
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://linkedin.com/in/malek-aljuhani) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malekaljuhani3@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-D94C1B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://malekaljohani.github.io/)
 </div>
 
 ---
